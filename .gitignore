@@ -1,0 +1,25 @@
+# IDE
+.idea/
+.vscode/
+.qodo/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+.env.production
+
+# Cache
+*.cache
+tmp/
+
+# Backup files
+*.bak
+*.backup
+*.old
