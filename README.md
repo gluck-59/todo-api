@@ -1,3 +1,4 @@
+###### дока честно AI generated 
 # To-Do List REST API
 
 Простой REST API для управления списком задач на чистом PHP с MySQL базой данных и Bootstrap интерфейсом.
@@ -31,13 +32,13 @@
 ### 1. Клонирование репозитория
 
 ```bash
-git clone https://github.com/yourusername/todo-api.git
+git clone https://github.com/gluck59/todo-api.git
 cd todo-api
 ```
 
 ### 2. Настройка базы данных
 
-Создайте базу данных MySQL и импортируйте структуру:
+Импортируйте структуру, дайте нужные права нужному юзеру
 
 ```bash
 mysql -u root -p < setup_database.sql
@@ -66,8 +67,8 @@ CREATE TABLE tasks (
 ```php
 define('DB_HOST', 'localhost');
 define('DB_NAME', 'todo_api');
-define('DB_USER', 'root');
-define('DB_PASS', '');
+define('DB_USER', 'todo_api');
+define('DB_PASS', 'todo_api');
 ```
 
 ### 4. Настройка веб-сервера
@@ -83,11 +84,6 @@ location / {
     try_files $uri $uri/ /api.php?$query_string;
 }
 ```
-
-### 5. Размещение на веб-сервере
-
-Разместите файлы проекта в корневой директории веб-сервера или создайте виртуальный хост.
-
 ## Использование
 
 ### Веб-интерфейс
@@ -134,6 +130,7 @@ curl -X DELETE http://yourdomain.com/tasks/1
 ```
 
 ## Структура проекта
+нет смысла разливать несчастных 10 файлов по дирам, но я знаю как надо
 
 ```
 restapi/
@@ -171,14 +168,14 @@ API включает валидацию данных:
 
 ## Технологии
 
-- **PHP 7.4+** - Backend
-- **MySQL 5.7+** - База данных
+- **PHP 7...8** - Backend
+- **MySQL 5...8+** - База данных
 - **Bootstrap 5** - Frontend UI
 - **Vanilla JavaScript** - Frontend логика
 
 ## Требования
 
-- PHP 7.4 или выше с расширениями:
+- PHP 7+ с расширениями:
   - PDO
   - PDO_MySQL
 - MySQL 5.7 или выше

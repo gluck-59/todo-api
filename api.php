@@ -39,6 +39,11 @@ function validateTaskData($data) {
     return $errors;
 }
 
+/**
+ * существуют разные подходы к обработке запросов API
+ * здесь сначла смотрим request method, на основе этого делаем остальное
+ * это больше относится к религии, я приму предпочтения из конкретного проекта
+ */
 try {
     switch ($request_method) {
         case 'GET':

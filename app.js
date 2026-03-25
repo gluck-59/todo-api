@@ -17,7 +17,7 @@ async function loadTasks() {
         renderTasks(tasks);
     } catch (error) {
         console.error('Error loading tasks:', error);
-        showError('Ошибка загрузки задач');
+        showError('Ошибка загрузки задач.');
     }
 }
 
@@ -28,7 +28,8 @@ function renderTasks(tasks) {
         tasksList.innerHTML = '<p class="text-center text-muted">Задач не найдено</p>';
         return;
     }
-    
+
+    // это не лучший способ формирования страницы, просто демонстрация "а я еще и вышивать умею"©
     const tasksHtml = tasks.map(task => `
         <div class="card mb-3">
             <div class="card-body">

@@ -1,8 +1,8 @@
 <?php
 define('DB_HOST', 'localhost');
 define('DB_NAME', 'todo_api');
-define('DB_USER', 'root');
-define('DB_PASS', '');
+define('DB_USER', 'todo_api');
+define('DB_PASS', 'todo_api');
 
 define('BASE_URL', 'http://localhost/restapi');
 
